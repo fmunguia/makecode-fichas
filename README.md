@@ -40,6 +40,11 @@ MakeCode, y quedan en `enlaces.json` y `enlaces.tex`. Si cambia alguno, hay que 
 | [`scr10-grafica-luz`](scr10-grafica-luz) | Ver la luz que mide la placa | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_03pMoCL1ggqC) | UD10: Ficha «El puerto serie» | Ejemplo | — |
 | [`scr10-mando`](scr10-mando) | Placa mando | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_R4RUuHFqUMyC) | UD10: Ficha «Radio y Bluetooth con Micro:Bit» | Ejemplo | — |
 | [`scr10-robot-radio`](scr10-robot-radio) | Placa robot (grupo 7) | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_fbHgzxX9E4i1) | UD10: Ficha «Radio y Bluetooth con Micro:Bit» | Ejemplo | Nezha |
+| [`scr-completa-piedra-papel-tijera`](scr-completa-piedra-papel-tijera) | Completa piedra, papel o tijera | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/scr-completa-piedra-papel-tijera) | Tema 2: Retos de MakeCode | Completa el programa | — |
+| [`scr-completa-alarma-luz`](scr-completa-alarma-luz) | Completa la alarma de luz | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/scr-completa-alarma-luz) | Tema 2: Retos de MakeCode | Completa el programa | — |
+| [`scr-completa-cronometro`](scr-completa-cronometro) | Completa el cronómetro | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/scr-completa-cronometro) | Tema 2: Retos de MakeCode | Completa el programa | — |
+| [`scr-completa-robot-radio`](scr-completa-robot-radio) | Completa el robot por radio | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/scr-completa-robot-radio) | Tema 3: Retos de MakeCode con el robot | Completa el programa | Nezha |
+| [`scr-completa-esquivar`](scr-completa-esquivar) | Completa el robot que esquiva | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/scr-completa-esquivar) | Tema 3: Retos de MakeCode con el robot | Completa el programa | Nezha, PlanetX |
 
 ### Taller de programación y robótica
 
@@ -64,8 +69,15 @@ MakeCode, y quedan en `enlaces.json` y `enlaces.tex`. Si cambia alguno, hay que 
 | [`taller10-parar-obstaculo`](taller10-parar-obstaculo) | Parar ante un obstáculo | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_YKq40RL2P65U) | UD10: Ficha «Programar los sensores» | Ejemplo | Nezha, PlanetX |
 | [`taller10-esquivar`](taller10-esquivar) | Esquivar obstáculos | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_0tVhjw4bcHcv) | UD10: Paso a paso «Esquivar obstáculos» | Ejemplo | Nezha, PlanetX |
 | [`taller10-robot-no-choca`](taller10-robot-no-choca) | El robot que no choca | [MakeCode](https://makecode.microbit.org/?lang=es-ES#pub:_2V4YF2VjuHHj) | UD10: Práctica con herramientas «El robot que no choca» | Práctica (solución) | Nezha, PlanetX |
+| [`taller-completa-semaforo`](taller-completa-semaforo) | Completa el semáforo | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-semaforo) | Tema 3: Retos de MakeCode | Completa el programa | — |
+| [`taller-completa-termometro`](taller-completa-termometro) | Completa el termómetro | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-termometro) | Tema 3: Retos de MakeCode | Completa el programa | — |
+| [`taller-completa-podometro`](taller-completa-podometro) | Completa el podómetro | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-podometro) | Tema 3: Retos de MakeCode | Completa el programa | — |
+| [`taller-completa-mando`](taller-completa-mando) | Completa el mando por radio | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-mando) | Tema 3: Retos de MakeCode | Completa el programa | — |
+| [`taller-completa-cuadrado`](taller-completa-cuadrado) | Completa el cuadrado del Nezha | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-cuadrado) | Tema 4: Retos de MakeCode con el Nezha | Completa el programa | Nezha |
+| [`taller-completa-pinza`](taller-completa-pinza) | Completa la pinza | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-pinza) | Tema 4: Retos de MakeCode con el Nezha | Completa el programa | Nezha |
+| [`taller-completa-aparcamiento`](taller-completa-aparcamiento) | Completa el sensor de aparcamiento | [Importar](https://github.com/fmunguia/makecode-fichas/tree/main/taller-completa-aparcamiento) | Tema 4: Retos de MakeCode con el Nezha | Completa el programa | Nezha, PlanetX |
 
-Las soluciones de las actividades «Arregla el programa» están en [SOLUCIONES.md](SOLUCIONES.md).
+Las soluciones de las actividades «Arregla el programa» y «Completa el programa» están en [SOLUCIONES.md](SOLUCIONES.md).
 
 ## Cómo están hechos
 
